@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "local.plaincraft.inputsafety.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "InvalidGlfwKeyMixin",
+    "ResourcefulLibFogSafetyMixin",
+    "TextureSheetParticleAccessor",
+    "ParticleEngineRenderSafetyMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_client_input_safety",
+  "version": "${version}",
+  "name": "PlainCraft Client Input Safety",
+  "description": "Client safety guards for invalid input and transient camera rendering state.",
+  "authors": ["PlainCraft"],
+  "environment": "client",
+  "mixins": [
+    "plaincraft-client-input-safety.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
